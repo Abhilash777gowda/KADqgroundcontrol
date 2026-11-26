@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 100" width="360" height="100">
+  <defs>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#66BB6A" />
+      <stop offset="100%" stop-color="#1B5E20" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD54F" />
+      <stop offset="100%" stop-color="#FFA000" />
+    </linearGradient>
+  </defs>
+
+  <!-- Emblem Backdrop -->
+  <circle cx="50" cy="50" r="42" fill="#141E16" stroke="#4CAF50" stroke-width="2.5" />
+
+  <!-- Quadcopter Arms -->
+  <line x1="28" y1="28" x2="72" y2="72" stroke="#4CAF50" stroke-width="4" stroke-linecap="round" />
+  <line x1="72" y1="28" x2="28" y2="72" stroke="#4CAF50" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Rotor Discs & Gold Hubs -->
+  <circle cx="26" cy="26" r="10" fill="none" stroke="#81C784" stroke-width="2" />
+  <circle cx="26" cy="26" r="3.5" fill="url(#goldGrad)" />
+
+  <circle cx="74" cy="26" r="10" fill="none" stroke="#81C784" stroke-width="2" />
+  <circle cx="74" cy="26" r="3.5" fill="url(#goldGrad)" />
+
+  <circle cx="26" cy="74" r="10" fill="none" stroke="#81C784" stroke-width="2" />
+  <circle cx="26" cy="74" r="3.5" fill="url(#goldGrad)" />
+
+  <circle cx="74" cy="74" r="10" fill="none" stroke="#81C784" stroke-width="2" />
+  <circle cx="74" cy="74" r="3.5" fill="url(#goldGrad)" />
+
+  <!-- Center Agricultural Leaf Body -->
+  <path d="M50 24 C63 32, 65 56, 50 74 C35 56, 37 32, 50 24 Z" fill="url(#leafGrad)" stroke="#FFD54F" stroke-width="1.8" />
+  <line x1="50" y1="30" x2="50" y2="68" stroke="#FFD54F" stroke-width="1.8" stroke-linecap="round" />
+  <line x1="50" y1="44" x2="57" y2="38" stroke="#A5D6A7" stroke-width="1.4" stroke-linecap="round" />
+  <line x1="50" y1="52" x2="43" y2="46" stroke="#A5D6A7" stroke-width="1.4" stroke-linecap="round" />
+
+  <!-- Typography -->
+  <text x="106" y="47" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="800" letter-spacing="1.2" fill="#FFFFFF">KRISHI ABHI</text>
+  <rect x="106" y="55" width="44" height="3.5" rx="1.75" fill="#4CAF50" />
+  <text x="158" y="64" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3.5" fill="#4CAF50">GCS</text>
+  <text x="106" y="80" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.6" fill="#FFD54F">PRECISION AGRI DRONES</text>
+</svg>

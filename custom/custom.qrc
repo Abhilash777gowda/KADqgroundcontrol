@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/custom/img">
+        <file alias="QGCLogoFull.svg">res/brand_logo.svg</file>
+        <file alias="QGCLogoWhite.svg">res/brand_logo.svg</file>
+        <file alias="QGCLogoArrow.svg">res/brand_logo.svg</file>
+        <file alias="SplashScreen.png">res/brand_logo.png</file>
+    </qresource>
+</RCC>
