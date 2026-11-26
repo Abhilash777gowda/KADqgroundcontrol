@@ -1,6 +1,5 @@
 #pragma once
 
-#include <QtCore/QLoggingCategory>
 #include <QtGui/QColor>
 #include <QtQml/QQmlAbstractUrlInterceptor>
 
@@ -8,8 +7,6 @@
 #include "QGCOptions.h"
 
 class QQmlApplicationEngine;
-
-Q_DECLARE_LOGGING_CATEGORY(CustomLog)
 
 class CustomOptions : public QGCOptions
 {
@@ -19,7 +16,7 @@ public:
     explicit CustomOptions(QObject *parent = nullptr);
 
     QColor toolbarBackgroundLight() const final { return QColor(QStringLiteral("#E8F5E9")); }
-    QColor toolbarBackgroundDark() const final { return QColor(QStringLiteral("#141E16")); }
+    QColor toolbarBackgroundDark()  const final { return QColor(QStringLiteral("#141E16")); }
 };
 
 /*===========================================================================*/
@@ -40,6 +37,7 @@ class CustomPlugin : public QGCCorePlugin
 
 public:
     explicit CustomPlugin(QObject *parent = nullptr);
+    ~CustomPlugin() override;
 
     static QGCCorePlugin *instance();
 
@@ -49,8 +47,7 @@ public:
     void destroyQmlApplicationEngine(QQmlApplicationEngine *qmlEngine) final;
 
 private:
-    CustomOptions *_options = nullptr;
-    QQmlApplicationEngine *_qmlEngine = nullptr;
-    CustomLogoUrlInterceptor *_urlInterceptor = nullptr;
+    CustomOptions               *_options       = nullptr;
+    QQmlApplicationEngine       *_qmlEngine     = nullptr;
+    CustomLogoUrlInterceptor    *_urlInterceptor = nullptr;
 };
-
