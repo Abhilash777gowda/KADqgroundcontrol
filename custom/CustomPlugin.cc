@@ -1,4 +1,5 @@
 #include "CustomPlugin.h"
+#include "QGCLoggingCategory.h"
 
 #include <QtCore/QApplicationStatic>
 #include <QtCore/QFile>
