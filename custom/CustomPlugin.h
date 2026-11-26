@@ -53,3 +53,4 @@ private:
     QQmlApplicationEngine *_qmlEngine = nullptr;
     CustomLogoUrlInterceptor *_urlInterceptor = nullptr;
 };
+

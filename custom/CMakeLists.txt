@@ -61,3 +61,4 @@ set(CUSTOM_QT_COMPONENTS
     Core
     PARENT_SCOPE
 )
+

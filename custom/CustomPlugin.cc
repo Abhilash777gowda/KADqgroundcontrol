@@ -110,3 +110,4 @@ void CustomPlugin::destroyQmlApplicationEngine(QQmlApplicationEngine *qmlEngine)
 
     QGCCorePlugin::destroyQmlApplicationEngine(qmlEngine);
 }
+

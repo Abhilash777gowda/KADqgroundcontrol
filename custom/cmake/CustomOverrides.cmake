@@ -17,3 +17,4 @@ set(QGC_ANDROID_PACKAGE_NAME "com.krishiabhidrones.gcs" CACHE STRING "Android pa
 if(EXISTS "${CMAKE_SOURCE_DIR}/${QGC_CUSTOM_DIR}/res/app_icon.ico")
     set(QGC_WINDOWS_ICON_PATH "${CMAKE_SOURCE_DIR}/${QGC_CUSTOM_DIR}/res/app_icon.ico" CACHE FILEPATH "Windows Icon Path" FORCE)
 endif()
+
