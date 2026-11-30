@@ -76,3 +76,4 @@ jobs:
           path: ${{ runner.temp }}/build/KrishiAbhiGCS-Windows-Installer.exe
           if-no-files-found: error
           retention-days: 30
+

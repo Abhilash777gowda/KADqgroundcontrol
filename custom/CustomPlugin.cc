@@ -1,5 +1,6 @@
 #include "CustomPlugin.h"
 
+#include <QtCore/QApplicationStatic>
 #include <QtCore/QFile>
 #include <QtQml/QQmlApplicationEngine>
 
@@ -44,25 +45,21 @@ QUrl CustomLogoUrlInterceptor::intercept(const QUrl &url, QQmlAbstractUrlInterce
 
 /*===========================================================================*/
 
-static CustomPlugin *s_instance = nullptr;
+Q_APPLICATION_STATIC(CustomPlugin, _customPluginInstance);
 
 CustomPlugin::CustomPlugin(QObject *parent)
     : QGCCorePlugin(parent)
     , _options(new CustomOptions(this))
 {
-    s_instance = this;
 }
 
 CustomPlugin::~CustomPlugin()
 {
-    if (s_instance == this) {
-        s_instance = nullptr;
-    }
 }
 
 QGCCorePlugin *CustomPlugin::instance()
 {
-    return s_instance;
+    return _customPluginInstance();
 }
 
 void CustomPlugin::paletteOverride(const QString &colorName, QGCPalette::PaletteColorInfo_t &colorInfo)
