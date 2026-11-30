@@ -23,11 +23,17 @@ if(ANDROID)
 
             file(REMOVE_RECURSE "${FINAL_ANDROID_DIR}")
             file(COPY "${DEFAULT_ANDROID_DIR}/" DESTINATION "${FINAL_ANDROID_DIR}")
-            # Remove stock adaptive icon XML so custom mipmap-*/ic_launcher.png assets are used on Android 8+.
-            file(REMOVE_RECURSE "${FINAL_ANDROID_DIR}/res/mipmap-anydpi")
+            # Remove stock adaptive/legacy icon assets so custom icons are used everywhere.
+            file(REMOVE_RECURSE
+                "${FINAL_ANDROID_DIR}/res/mipmap-anydpi"
+                "${FINAL_ANDROID_DIR}/res/mipmap-anydpi-v26"
+                "${FINAL_ANDROID_DIR}/res/mipmap-ldpi"
+                "${FINAL_ANDROID_DIR}/res/drawable-ldpi"
+            )
+            file(REMOVE "${FINAL_ANDROID_DIR}/res/drawable/ic_launcher_foreground.xml")
             file(COPY "${CUSTOM_ANDROID_DIR}/" DESTINATION "${FINAL_ANDROID_DIR}")
 
-            set(QGC_ANDROID_PACKAGE_SOURCE_DIR "${FINAL_ANDROID_DIR}")
+            set(QGC_ANDROID_PACKAGE_SOURCE_DIR "${FINAL_ANDROID_DIR}" CACHE PATH "Android package source directory" FORCE)
             set(QGC_ANDROID_PACKAGE_SOURCE_DIR "${FINAL_ANDROID_DIR}" PARENT_SCOPE)
             message(STATUS "QGC: Android package template path set to: ${QGC_ANDROID_PACKAGE_SOURCE_DIR}")
         endif()
