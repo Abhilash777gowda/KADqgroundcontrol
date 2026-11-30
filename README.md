@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="custom/res/KrishiAbhiLogo.jpeg" alt="Krishi Abhi Drones LLP Logo" width="260">
+  <img src="custom/res/KRISHI ABHI LOGO.jpeg" alt="Krishi Abhi Drones LLP Logo" width="260">
 </p>
 
 <h1 align="center">Krishi Abhi GCS</h1>
